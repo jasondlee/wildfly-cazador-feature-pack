@@ -94,7 +94,7 @@ public final class LocalObservabilityExtension implements Extension {
     private static final SimpleAttributeDefinition LIMIT = SimpleAttributeDefinitionBuilder
             .create("limit", ModelType.INT, true)
             .setDefaultValue(new ModelNode(500))
-            .setValidator(new IntRangeValidator(1, 500, true, false))
+            .setValidator(new IntRangeValidator(1, CaptureService.MAX_ENTRIES, true, false))
             .build();
 
     /** {@inheritDoc} */

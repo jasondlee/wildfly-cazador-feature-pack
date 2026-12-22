@@ -49,6 +49,8 @@ import org.jboss.dmr.ModelNode;
 
 /** Captures local metrics and spans for the management console, independently from the configured exporters. */
 final class CaptureService implements SpanProcessor, MetricExporter {
+    static final int MAX_ENTRIES = 8192;
+
     private static final AttributeKey<String> OTEL_DEPLOYMENT = AttributeKey.stringKey("deployment.name");
     private static final String MICROMETER_DEPLOYMENT = "WF_DEPLOYMENT";
     private static final String DEPLOYMENT = "deployment";
@@ -56,7 +58,6 @@ final class CaptureService implements SpanProcessor, MetricExporter {
     private static final String MICROMETER = "micrometer";
     private static final String RUNTIME_SCOPE = "runtime-scope";
     private static final Duration RETENTION = Duration.ofMinutes(15);
-    private static final int MAX_ENTRIES = 8192;
     private static final int MAX_BYTES = 4 * 1024 * 1024;
 
     private final RecentTelemetryStore metrics = new RecentTelemetryStore(RETENTION, MAX_ENTRIES, MAX_BYTES, System::nanoTime);
