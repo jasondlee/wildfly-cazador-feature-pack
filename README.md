@@ -79,3 +79,6 @@ The read operation uses WildFly management authorization. In RBAC mode telemetry
 /subsystem=local-observability:read-telemetry(signal=metrics,source=micrometer,limit=10)
 /subsystem=local-observability:read-telemetry(signal=traces,deployment="example.war",limit=10)
 ```
+## Gallery 
+
+![Metrics Screenshot](metrics.png)
