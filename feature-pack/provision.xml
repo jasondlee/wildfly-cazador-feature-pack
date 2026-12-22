@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<installation xmlns="urn:jboss:galleon:provisioning:3.0">
+    <feature-pack location="org.wildfly:wildfly-galleon-pack:43.0.0.Final-SNAPSHOT">
+        <default-configs inherit="false"/>
+        <packages inherit="false"/>
+    </feature-pack>
+    <feature-pack location="org.jboss.hal:hal-op-feature-pack:0.6.9-SNAPSHOT">
+        <default-configs inherit="false"/>
+        <packages inherit="false"/>
+    </feature-pack>
+    <feature-pack location="org.wildfly.extras:cazador-feature-pack:0.1.0-SNAPSHOT">
+        <default-configs inherit="false"/>
+        <packages inherit="false"/>
+    </feature-pack>
+    <config model="standalone" name="standalone.xml">
+        <layers>
+            <include name="ee-core-profile-server"/>
+            <include name="management"/>
+            <include name="core-tools"/>
+            <include name="opentelemetry"/>
+            <include name="micrometer"/>
+            <include name="local-observability"/>
+            <include name="halop"/>
+        </layers>
+    </config>
+    <options>
+        <option name="jboss-fork-embedded" value="true"/>
+        <option name="stability-level" value="preview"/>
+    </options>
+</installation>

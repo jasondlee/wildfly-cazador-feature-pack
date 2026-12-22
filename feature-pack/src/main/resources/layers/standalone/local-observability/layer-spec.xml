@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<layer-spec xmlns="urn:jboss:galleon:layer-spec:2.0" name="local-observability">
+    <feature spec="subsystem.local-observability"/>
+    <packages>
+        <package name="org.wildfly.extension.localobservability"/>
+    </packages>
+</layer-spec>
