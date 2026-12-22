@@ -2,9 +2,11 @@
 
 > **Experimental.** Everything about this project may change, including its working name, features, APIs, and setup.
 
-Cazador adds an Observability page to halOP for troubleshooting one standalone WildFly server. Select the server or a deployment, chart recent metrics from Micrometer or OpenTelemetry, and open a trace to see its spans on a waterfall.
+Cazador adds an Observability page to WildFly's [HAL](https://github.com/hal/foundation) for troubleshooting one standalone WildFly server. Select the server or a deployment, chart recent metrics from Micrometer or OpenTelemetry, and open a trace to see its spans on a waterfall.
 
 Filter meters by name or source, and click a chart to inspect its values and tags. The demo captures telemetry in WildFly so you can try it without setting up a collector.
+
+The name "cazador" draws inspiration from [Jaeger project](https://www.jaegertracing.io/), the open source distributed tracing platform. *Jaeger* is based on the German word *Jäger* (“hunter”), and *Cazador* is the Spanish translation. 
 
 ## Get the source
 
